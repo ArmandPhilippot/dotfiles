@@ -106,7 +106,6 @@ packages_linux:
     - thunar-media-tags-plugin
     - xfce4-appfinder
     - xfce4-clipman-plugin
-    - xfce4-datetime-plugin
     - xfce4-notes-plugin
     - xfce4-places-plugin
     - xfce4-power-manager
