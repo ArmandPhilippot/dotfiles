@@ -2,6 +2,7 @@
 {{- $name := promptStringOnce . "name" "Full name:" -}}
 {{- $gitEmail := promptStringOnce . "gitEmail" "Email address for git:" -}}
 {{- $signingKey := promptStringOnce . "signingKey" "Signing key:" -}}
+{{- $npmToken := promptStringOnce . "npmToken" "npm token:" -}}
 
 {{- if eq .chezmoi.os "linux" -}}
 persistentState: "~/.local/state/chezmoi/chezmoi.boltdb"
@@ -17,3 +18,4 @@ data:
   name: {{ $name | quote }}
   profile: {{ $profile | quote }}
   signingKey: {{ $signingKey | quote }}
+  npmToken: {{ $npmToken | quote }}
