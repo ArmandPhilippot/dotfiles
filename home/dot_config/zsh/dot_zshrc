@@ -66,13 +66,17 @@ fi
 # pnpm
 export PNPM_HOME='/home/armand/.local/share/pnpm'
 case ":$PATH:" in
-  *":$PNPM_HOME/bin:"*) ;;
+  ":$PNPM_HOME/bin:"*) ;;
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
 
 # Turso
-export PATH="$PATH:${XDG_DATA_HOME}/turso"
+if [[ -d "${XDG_DATA_HOME}/turso" ]]; then
+	export PATH="$PATH:${XDG_DATA_HOME}/turso"
+fi
 
 # Rust
-source "${XDG_DATA_HOME}/cargo/env"
+if [[ -d "${XDG_DATA_HOME}/cargo" ]]; then
+	source "${XDG_DATA_HOME}/cargo/env"
+fi
