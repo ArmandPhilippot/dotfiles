@@ -2,6 +2,7 @@
   "breadcrumbs.enabled": true,
   "breadcrumbs.filePath": "on",
   "breadcrumbs.icons": true,
+  "chat.agent.sandbox.enabled": "on",
   "editor.autoClosingBrackets": "always",
   "editor.autoClosingComments": "always",
   "editor.autoClosingQuotes": "always",
@@ -56,6 +57,8 @@
   "workbench.preferredLightColorTheme": "Coldark - Cold",
   // Extensions
   "biome.suggestInstallingGlobally": false,
+  "claudeCode.newLook": true,
+  "claudeCode.systemNotifications": true,
   "liveServer.settings.NoBrowser": true,
   "projectManager.ignoreProjectsWithinProjects": true,
   "projectManager.git.baseFolders": [
