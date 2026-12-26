@@ -58,7 +58,10 @@
   "biome.suggestInstallingGlobally": false,
   "liveServer.settings.NoBrowser": true,
   "projectManager.ignoreProjectsWithinProjects": true,
-  "projectManager.git.baseFolders": ["/home/armand/dev/repos/"],
+  "projectManager.git.baseFolders": [
+    "/home/armand/dev/projects/",
+    "/home/armand/dev/oss/"
+  ],
   "redhat.telemetry.enabled": false,
   // Languages settings
   "[astro]": {
